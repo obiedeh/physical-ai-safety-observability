@@ -1,8 +1,8 @@
 # Physical AI Safety Observability
 
-**Status: Functional. Under active field validation and tuning on live cameras.**
+**Status: Functional. Runs on Jetson AGX Thor against simulation footage and generated clips. Live-camera and real-site validation have not been done yet.**
 
-Runtime safety layer for robots and industrial workcells: cameras configured in a web UI, a vision-language model inspecting frames on the device, safety rules turning its output into structured events, and an operator console to review them. Measured on Jetson AGX Thor: the pipeline's runtime overhead with a mock model, per-frame inference cost with Cosmos-Reason2 served locally by vLLM, and the constrained-decoding guard against the real model server. Detection quality is not measured; no labelled ground truth exists yet.
+Runtime safety layer for robots and industrial workcells: cameras configured in a web UI, a vision-language model inspecting frames on the device, safety rules turning its output into structured events, and an operator console to review them. Measured on Jetson AGX Thor: the pipeline's runtime overhead with a mock model, per-frame inference cost with Cosmos-Reason2 served locally by vLLM, and the constrained-decoding guard against the real model server. Detection quality is measured only on 60 labeled simulation pictures, with the full build's scorer ([results](#labeled-simulation-results-2026-10-17-and-2026-11-14)); nothing has been scored on real-world footage.
 
 The goal is operational review, not demo object detection. Nothing here acts autonomously.
 

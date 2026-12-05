@@ -227,7 +227,7 @@ def build_page(rows: list[dict], charts: dict[str, str], repo_url: str) -> str:
         cards.append(f"<div class='card'><strong>{fmt(best['inf_p50'], 2)} s p50</strong><span>Cosmos-Reason2-2B per frame under a JSON-schema grammar, {fmt(best['out_of_vocab'])} out-of-vocabulary labels, {fmt(best['persons'])} phantom persons</span></div>")
     if big:
         cards.append(f"<div class='card'><strong>{fmt(big['inf_p50'], 2)} s p50</strong><span>Cosmos-Reason2-8B under the same grammar, {fmt(big['persons'])} phantom persons, {fmt(big['events'])} false events</span></div>")
-    cards.append("<div class='card'><strong class='warn'>not measured</strong><span>precision and recall: no labelled ground truth exists yet</span></div>")
+    cards.append("<div class='card'><strong class='warn'>not measured</strong><span>precision and recall on this footage: it has no labels; 60 labeled simulation pictures are scored in the README</span></div>")
 
     figs = "".join(
         f"<figure>{svg}<figcaption>{html.escape(cap)}</figcaption></figure>"
@@ -254,7 +254,7 @@ def build_page(rows: list[dict], charts: dict[str, str], repo_url: str) -> str:
 
 <h2>What is not established</h2>
 <ul>
-<li>No precision or recall for any rule: there is no labelled ground truth. The grammar fixes the vocabulary; only ground truth can score the detections.</li>
+<li>No precision or recall for any rule on this footage: it has no labels. The grammar fixes the vocabulary; only ground truth can score the detections. Results on 60 labeled simulation pictures, scored in the full build, are in the README and on the results page.</li>
 <li>No real camera input in these runs; the footage is simulation.</li>
 <li>Runs are 60 to 390 seconds, not sustained operation.</li>
 <li>Sixty frames of one video is a signal about the 8B, not a rate.</li>
