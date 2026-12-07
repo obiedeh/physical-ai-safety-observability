@@ -1,0 +1,4321 @@
+{
+ "schema": "construction-ppe-photo-comparison-v1",
+ "session": "construction_ppe_2026-12-06_session.json",
+ "dataset": "Ultralytics Construction-PPE dataset, Ultralytics team, November 2026, CC BY 4.0 (https://docs.ultralytics.com/datasets/detect/construction-ppe). Validation split, 200 photos, scaled to a 1280-pixel long side.",
+ "idle_board_power_mw_p50": 20870.0,
+ "runs": {
+  "cosmos-reason2": [
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 21,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 332,
+     "matched_persons": 331
+    },
+    "person_recall": 0.6881496881496881,
+    "person_precision": 0.9969879518072289,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 64,
+      "fp": 4,
+      "fn": 27,
+      "tn": 105,
+      "precision": 0.9411764705882353,
+      "recall": 0.7032967032967034
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 2,
+      "fn": 29,
+      "tn": 114,
+      "precision": 0.9649122807017544,
+      "recall": 0.6547619047619048
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 90,
+      "fp": 17,
+      "fn": 10,
+      "tn": 208,
+      "unread": 0,
+      "precision": 0.8411214953271028,
+      "recall": 0.9
+     },
+     "vest": {
+      "tp": 63,
+      "fp": 14,
+      "fn": 12,
+      "tn": 240,
+      "unread": 0,
+      "precision": 0.8181818181818182,
+      "recall": 0.84
+     }
+    },
+    "answer_ms": {
+     "p50": 2754.293344449252,
+     "p95": 8297.998395049945
+    },
+    "board_power_mw_p50": 68114.0,
+    "board_power_mw_peak": 123734,
+    "run": 1
+   },
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 21,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 335,
+     "matched_persons": 334
+    },
+    "person_recall": 0.6943866943866944,
+    "person_precision": 0.9970149253731343,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 64,
+      "fp": 4,
+      "fn": 27,
+      "tn": 105,
+      "precision": 0.9411764705882353,
+      "recall": 0.7032967032967034
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 2,
+      "fn": 29,
+      "tn": 114,
+      "precision": 0.9649122807017544,
+      "recall": 0.6547619047619048
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 90,
+      "fp": 17,
+      "fn": 11,
+      "tn": 210,
+      "unread": 0,
+      "precision": 0.8411214953271028,
+      "recall": 0.8910891089108911
+     },
+     "vest": {
+      "tp": 63,
+      "fp": 14,
+      "fn": 12,
+      "tn": 243,
+      "unread": 0,
+      "precision": 0.8181818181818182,
+      "recall": 0.84
+     }
+    },
+    "answer_ms": {
+     "p50": 2704.2186384787783,
+     "p95": 8183.584511978552
+    },
+    "board_power_mw_p50": 69454.0,
+    "board_power_mw_peak": 132236,
+    "run": 2
+   },
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 19,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 337,
+     "matched_persons": 336
+    },
+    "person_recall": 0.6985446985446986,
+    "person_precision": 0.9970326409495549,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 64,
+      "fp": 4,
+      "fn": 27,
+      "tn": 105,
+      "precision": 0.9411764705882353,
+      "recall": 0.7032967032967034
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 2,
+      "fn": 29,
+      "tn": 114,
+      "precision": 0.9649122807017544,
+      "recall": 0.6547619047619048
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 90,
+      "fp": 17,
+      "fn": 11,
+      "tn": 212,
+      "unread": 0,
+      "precision": 0.8411214953271028,
+      "recall": 0.8910891089108911
+     },
+     "vest": {
+      "tp": 63,
+      "fp": 14,
+      "fn": 12,
+      "tn": 245,
+      "unread": 0,
+      "precision": 0.8181818181818182,
+      "recall": 0.84
+     }
+    },
+    "answer_ms": {
+     "p50": 2690.360104548745,
+     "p95": 8185.700771864504
+    },
+    "board_power_mw_p50": 69568.0,
+    "board_power_mw_peak": 140588,
+    "run": 3
+   }
+  ],
+  "cosmos3-edge": [
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 43,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 275,
+     "matched_persons": 272
+    },
+    "person_recall": 0.5654885654885655,
+    "person_precision": 0.9890909090909091,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 57,
+      "fp": 4,
+      "fn": 34,
+      "tn": 105,
+      "precision": 0.9344262295081968,
+      "recall": 0.6263736263736264
+     },
+     "vest": {
+      "tp": 47,
+      "fp": 3,
+      "fn": 37,
+      "tn": 113,
+      "precision": 0.94,
+      "recall": 0.5595238095238095
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 67,
+      "fp": 0,
+      "fn": 8,
+      "tn": 190,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.8933333333333333
+     },
+     "vest": {
+      "tp": 49,
+      "fp": 1,
+      "fn": 16,
+      "tn": 202,
+      "unread": 0,
+      "precision": 0.98,
+      "recall": 0.7538461538461538
+     }
+    },
+    "answer_ms": {
+     "p50": 3048.1668155407533,
+     "p95": 8178.356684045866
+    },
+    "board_power_mw_p50": 66638.0,
+    "board_power_mw_peak": 114430,
+    "run": 1
+   },
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 46,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 269,
+     "matched_persons": 266
+    },
+    "person_recall": 0.553014553014553,
+    "person_precision": 0.9888475836431226,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 54,
+      "fp": 4,
+      "fn": 37,
+      "tn": 105,
+      "precision": 0.9310344827586207,
+      "recall": 0.5934065934065934
+     },
+     "vest": {
+      "tp": 45,
+      "fp": 3,
+      "fn": 39,
+      "tn": 113,
+      "precision": 0.9375,
+      "recall": 0.5357142857142857
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 61,
+      "fp": 0,
+      "fn": 8,
+      "tn": 191,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.8840579710144928
+     },
+     "vest": {
+      "tp": 46,
+      "fp": 1,
+      "fn": 17,
+      "tn": 199,
+      "unread": 0,
+      "precision": 0.9787234042553191,
+      "recall": 0.7301587301587301
+     }
+    },
+    "answer_ms": {
+     "p50": 3031.42014099285,
+     "p95": 8108.358961995691
+    },
+    "board_power_mw_p50": 66982.0,
+    "board_power_mw_peak": 116354,
+    "run": 2
+   },
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 200,
+     "failed_reads": 44,
+     "errors": 0,
+     "gt_persons": 481,
+     "pred_persons": 279,
+     "matched_persons": 275
+    },
+    "person_recall": 0.5717255717255717,
+    "person_precision": 0.985663082437276,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 56,
+      "fp": 4,
+      "fn": 35,
+      "tn": 105,
+      "precision": 0.9333333333333333,
+      "recall": 0.6153846153846154
+     },
+     "vest": {
+      "tp": 45,
+      "fp": 4,
+      "fn": 39,
+      "tn": 112,
+      "precision": 0.9183673469387755,
+      "recall": 0.5357142857142857
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 64,
+      "fp": 0,
+      "fn": 8,
+      "tn": 196,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.8888888888888888
+     },
+     "vest": {
+      "tp": 45,
+      "fp": 2,
+      "fn": 19,
+      "tn": 205,
+      "unread": 0,
+      "precision": 0.9574468085106383,
+      "recall": 0.703125
+     }
+    },
+    "answer_ms": {
+     "p50": 3036.900637438521,
+     "p95": 8101.0910861659795
+    },
+    "board_power_mw_p50": 67082.0,
+    "board_power_mw_peak": 115566,
+    "run": 3
+   }
+  ]
+ },
+ "photos_read_by_all_runs": 140,
+ "runs_on_photos_read_by_all": {
+  "cosmos-reason2": [
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 235,
+     "matched_persons": 235
+    },
+    "person_recall": 0.9475806451612904,
+    "person_precision": 1.0,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 50,
+      "fp": 3,
+      "fn": 6,
+      "tn": 81,
+      "precision": 0.9433962264150944,
+      "recall": 0.8928571428571429
+     },
+     "vest": {
+      "tp": 47,
+      "fp": 2,
+      "fn": 7,
+      "tn": 84,
+      "precision": 0.9591836734693877,
+      "recall": 0.8703703703703703
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 60,
+      "fp": 11,
+      "fn": 5,
+      "tn": 157,
+      "unread": 0,
+      "precision": 0.8450704225352113,
+      "recall": 0.9230769230769231
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 7,
+      "fn": 5,
+      "tn": 166,
+      "unread": 0,
+      "precision": 0.8870967741935484,
+      "recall": 0.9166666666666666
+     }
+    },
+    "answer_ms": {
+     "p50": 2263.21662357077,
+     "p95": 4014.5973740145564
+    },
+    "board_power_mw_p50": 68114.0,
+    "board_power_mw_peak": 123734,
+    "run": 1
+   },
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 235,
+     "matched_persons": 235
+    },
+    "person_recall": 0.9475806451612904,
+    "person_precision": 1.0,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 50,
+      "fp": 3,
+      "fn": 6,
+      "tn": 81,
+      "precision": 0.9433962264150944,
+      "recall": 0.8928571428571429
+     },
+     "vest": {
+      "tp": 47,
+      "fp": 2,
+      "fn": 7,
+      "tn": 84,
+      "precision": 0.9591836734693877,
+      "recall": 0.8703703703703703
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 60,
+      "fp": 11,
+      "fn": 5,
+      "tn": 157,
+      "unread": 0,
+      "precision": 0.8450704225352113,
+      "recall": 0.9230769230769231
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 7,
+      "fn": 5,
+      "tn": 166,
+      "unread": 0,
+      "precision": 0.8870967741935484,
+      "recall": 0.9166666666666666
+     }
+    },
+    "answer_ms": {
+     "p50": 2175.6303415168077,
+     "p95": 3936.0721551347524
+    },
+    "board_power_mw_p50": 69454.0,
+    "board_power_mw_peak": 132236,
+    "run": 2
+   },
+   {
+    "backend": "cosmos-reason2",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 235,
+     "matched_persons": 235
+    },
+    "person_recall": 0.9475806451612904,
+    "person_precision": 1.0,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 50,
+      "fp": 3,
+      "fn": 6,
+      "tn": 81,
+      "precision": 0.9433962264150944,
+      "recall": 0.8928571428571429
+     },
+     "vest": {
+      "tp": 47,
+      "fp": 2,
+      "fn": 7,
+      "tn": 84,
+      "precision": 0.9591836734693877,
+      "recall": 0.8703703703703703
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 60,
+      "fp": 11,
+      "fn": 5,
+      "tn": 157,
+      "unread": 0,
+      "precision": 0.8450704225352113,
+      "recall": 0.9230769230769231
+     },
+     "vest": {
+      "tp": 55,
+      "fp": 7,
+      "fn": 5,
+      "tn": 166,
+      "unread": 0,
+      "precision": 0.8870967741935484,
+      "recall": 0.9166666666666666
+     }
+    },
+    "answer_ms": {
+     "p50": 2145.733691053465,
+     "p95": 3933.8789600878954
+    },
+    "board_power_mw_p50": 69568.0,
+    "board_power_mw_peak": 140588,
+    "run": 3
+   }
+  ],
+  "cosmos3-edge": [
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 240,
+     "matched_persons": 238
+    },
+    "person_recall": 0.9596774193548387,
+    "person_precision": 0.9916666666666667,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 52,
+      "fp": 4,
+      "fn": 4,
+      "tn": 80,
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286
+     },
+     "vest": {
+      "tp": 42,
+      "fp": 3,
+      "fn": 12,
+      "tn": 83,
+      "precision": 0.9333333333333333,
+      "recall": 0.7777777777777778
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 5,
+      "tn": 169,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.9230769230769231
+     },
+     "vest": {
+      "tp": 44,
+      "fp": 1,
+      "fn": 16,
+      "tn": 173,
+      "unread": 0,
+      "precision": 0.9777777777777777,
+      "recall": 0.7333333333333333
+     }
+    },
+    "answer_ms": {
+     "p50": 2295.072679175064,
+     "p95": 5776.7887560185045
+    },
+    "board_power_mw_p50": 66638.0,
+    "board_power_mw_peak": 114430,
+    "run": 1
+   },
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 241,
+     "matched_persons": 239
+    },
+    "person_recall": 0.9637096774193549,
+    "person_precision": 0.991701244813278,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 52,
+      "fp": 4,
+      "fn": 4,
+      "tn": 80,
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286
+     },
+     "vest": {
+      "tp": 42,
+      "fp": 3,
+      "fn": 12,
+      "tn": 83,
+      "precision": 0.9333333333333333,
+      "recall": 0.7777777777777778
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 59,
+      "fp": 0,
+      "fn": 6,
+      "tn": 171,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.9076923076923077
+     },
+     "vest": {
+      "tp": 43,
+      "fp": 1,
+      "fn": 17,
+      "tn": 175,
+      "unread": 0,
+      "precision": 0.9772727272727273,
+      "recall": 0.7166666666666667
+     }
+    },
+    "answer_ms": {
+     "p50": 2254.624260007404,
+     "p95": 5604.376804083586
+    },
+    "board_power_mw_p50": 66982.0,
+    "board_power_mw_peak": 116354,
+    "run": 2
+   },
+   {
+    "backend": "cosmos3-edge",
+    "totals": {
+     "photos": 140,
+     "failed_reads": 0,
+     "errors": 0,
+     "gt_persons": 248,
+     "pred_persons": 242,
+     "matched_persons": 240
+    },
+    "person_recall": 0.967741935483871,
+    "person_precision": 0.9917355371900827,
+    "missing_photo": {
+     "hard_hat": {
+      "tp": 52,
+      "fp": 4,
+      "fn": 4,
+      "tn": 80,
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286
+     },
+     "vest": {
+      "tp": 41,
+      "fp": 4,
+      "fn": 13,
+      "tn": 82,
+      "precision": 0.9111111111111111,
+      "recall": 0.7592592592592593
+     }
+    },
+    "missing_person": {
+     "hard_hat": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 5,
+      "tn": 171,
+      "unread": 0,
+      "precision": 1.0,
+      "recall": 0.9230769230769231
+     },
+     "vest": {
+      "tp": 41,
+      "fp": 2,
+      "fn": 19,
+      "tn": 174,
+      "unread": 0,
+      "precision": 0.9534883720930233,
+      "recall": 0.6833333333333333
+     }
+    },
+    "answer_ms": {
+     "p50": 2266.9685885775834,
+     "p95": 5701.344134984538
+    },
+    "board_power_mw_p50": 67082.0,
+    "board_power_mw_peak": 115566,
+    "run": 3
+   }
+  ]
+ },
+ "per_photo_run1": {
+  "cosmos-reason2": [
+   {
+    "file": "source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-150feca69395fa769adccdc8e157e935.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-17e8cd16e406c9f394f05f7ec1b33947.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-1bf1b490d2ff04f9db9bb55f74db9bd5.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-223442b1ecf2d156710f2b828bb05db2.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 9,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-23d79ca5bf1c6544231641a70af3f37d.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 2,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-241f49c7c7ae0145e383951c72962fb9.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-38d248f0e2100035cc7c30a81392baa8.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-3dec6deaf0d256258b125015a036bb67.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-3f184ae68fc6f7534cd774fed7b212fb.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-485eb05877af0e242d34e297d390c7cd.jpg",
+    "status": "complete",
+    "persons": 9,
+    "gt_persons": 9,
+    "matched": 8,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-49167518cb619cd5c12a8f33872f9b7e.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-4c206d0f090805255c642a9a3d58d0e5.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-4cd393d3dd8a7a83a25d413bdeadfd23.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-4e4870d31f0c2ff366debd49c66a0803.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 11,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-56088ecf75821c1b93f4015a2bc0a071.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 13,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-565c1ab59a24c4d04e0909ae74c93f0d.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5a67f7bc0dd29deee4039b7c839d6663.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5ddf92ab1c7359b8db38cb868a5d2961.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-5fd28e2e77938704bc78db0ee3ed95c5.jpg",
+    "status": "complete",
+    "persons": 6,
+    "gt_persons": 7,
+    "matched": 6,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5ff9631584ae41efd2b7f508e6b24947.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 5,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-63861e8188160ca09d7e331600db6cad.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 5,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6af78fcdef2424c52bcfefc5f4cf220d.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6be0ee79a4c7364262f7c9b4820fde0c.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 3,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6f3ca58e9c68013699ea32f8af0ceef9.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-721db38767f12afe8741916b5bb5eec5.jpg",
+    "status": "complete",
+    "persons": 6,
+    "gt_persons": 7,
+    "matched": 6,
+    "hard_hat_photo": "fp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-7721c50dc1f5f6aeb19990a9916e863c.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-7d7efb1f8ffa163b8633ef84992a0bb7.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-801ff8c7ea69847ba9cc5dcfb4df1892.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "fp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-80f7d6e0d1a55f09fb7c6f149a791e7d.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-8473d8f6d74a556cf5c2ddda99432b04.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-84927cebf7c164830f2befea9afb6702.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-8497dd5065ce426e2d223085b4a773a0.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-884ce8ac82984a62565821b150882347.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-8ab3d789269f96488e51d8550b563200.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-93d9c238b1d6487376f089319bed5fc8.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 7,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-9b649b7415bcb389744b5dcc00c39a00.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-9e10b0409f922546c35b276eb5a5756e.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-a8c726058fc542d983d5eb9427f86f09.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "fp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-aaa3355b226f41989845a45462c68cdb.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-aace0a9a1ad6cbfe9e492e99b2eb14e4.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-ab1fb85dccb8e6325a99fca62a476ef7.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-ab78be39fcf54451aa89437c75b82cb2.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-af366d748c1fb9a8dbe8345ed8bd35c1.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-af866a11bbf9d7013ede2dedda277e6f.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-b08681d985288f3ddcc52556c4445bab.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-b58c93c47793ff3f0010e6cf29c7ca98.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-c29c306002a2f421917c4a9b59f449f7.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 3,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 10,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-c565c40ac5d9c5f2659804a3826ab942.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 5,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-c80c8c85444532b3d6bbd799e6c9c4b8.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-ca41ff5d10bb701e0976d54c8acd58d6.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-ce9bda3a2d92dbfcd2a2256b6d8e17f4.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-d0264a817d1338b876dcc82c1e5575cb.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 5,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-d3bebfae725c4105a5c7233da9440b24.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-ea0ae6faa6f33684ea285af1f6eae79c.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 6,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-f90f8c78e44eb2d40158a732d46901c8.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-021.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-022.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 11,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-023.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-024.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 13,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-025.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-046.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-047.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-048.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-049.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-050.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-071.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-072.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-073.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-074.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-075.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-096.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-097.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-098.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-099.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-100.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-121.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-122.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-123.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-124.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-125.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-146.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-147.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-148.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-149.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-150.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-171.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-172.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-173.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-174.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-175.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-196.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-197.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-198.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-199.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-200.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-221.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-222.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-223.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-224.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-225.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-246.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-247.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-248.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-249.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "fp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-250.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-271.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-272.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-273.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-274.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-275.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-296.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-297.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-298.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-299.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-300.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-321.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-322.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-323.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-324.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-325.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-346.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-347.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-348.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-349.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-350.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-371.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-372.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 2,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-373.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-374.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-375.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-396.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-397.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-398.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-399.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-400.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-421.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-422.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-423.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-424.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-425.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 2,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-446.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-447.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-448.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-449.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-450.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-471.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-472.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-473.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-474.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-475.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-496.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-497.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-498.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-499.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-500.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-521.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-522.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-523.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-524.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-525.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 3,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-546.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-547.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-548.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-549.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-550.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-571.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-572.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-573.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-574.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-575.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-596.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-597.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-598.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-599.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-600.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-621.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-622.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 3,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-623.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-624.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-625.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-646.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-647.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-648.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-649.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-650.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-671.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-672.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-673.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-674.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-675.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-696.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-697.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-698.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-699.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-700.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-705.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   }
+  ],
+  "cosmos3-edge": [
+   {
+    "file": "source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-150feca69395fa769adccdc8e157e935.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-17e8cd16e406c9f394f05f7ec1b33947.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-1bf1b490d2ff04f9db9bb55f74db9bd5.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-223442b1ecf2d156710f2b828bb05db2.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 9,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-23d79ca5bf1c6544231641a70af3f37d.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-241f49c7c7ae0145e383951c72962fb9.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 3,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-38d248f0e2100035cc7c30a81392baa8.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-3dec6deaf0d256258b125015a036bb67.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-3f184ae68fc6f7534cd774fed7b212fb.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-485eb05877af0e242d34e297d390c7cd.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 9,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-49167518cb619cd5c12a8f33872f9b7e.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-4c206d0f090805255c642a9a3d58d0e5.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-4cd393d3dd8a7a83a25d413bdeadfd23.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "fp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-4e4870d31f0c2ff366debd49c66a0803.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 11,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-56088ecf75821c1b93f4015a2bc0a071.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 13,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-565c1ab59a24c4d04e0909ae74c93f0d.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5a67f7bc0dd29deee4039b7c839d6663.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5ddf92ab1c7359b8db38cb868a5d2961.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-5fd28e2e77938704bc78db0ee3ed95c5.jpg",
+    "status": "complete",
+    "persons": 7,
+    "gt_persons": 7,
+    "matched": 7,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-5ff9631584ae41efd2b7f508e6b24947.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 5,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-63861e8188160ca09d7e331600db6cad.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6af78fcdef2424c52bcfefc5f4cf220d.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6be0ee79a4c7364262f7c9b4820fde0c.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 3,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-6f3ca58e9c68013699ea32f8af0ceef9.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-721db38767f12afe8741916b5bb5eec5.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 7,
+    "matched": 5,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-7721c50dc1f5f6aeb19990a9916e863c.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-7d7efb1f8ffa163b8633ef84992a0bb7.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-801ff8c7ea69847ba9cc5dcfb4df1892.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-80f7d6e0d1a55f09fb7c6f149a791e7d.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-8473d8f6d74a556cf5c2ddda99432b04.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-84927cebf7c164830f2befea9afb6702.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-8497dd5065ce426e2d223085b4a773a0.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-884ce8ac82984a62565821b150882347.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-8ab3d789269f96488e51d8550b563200.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-93d9c238b1d6487376f089319bed5fc8.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 7,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-9b649b7415bcb389744b5dcc00c39a00.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-9e10b0409f922546c35b276eb5a5756e.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-a8c726058fc542d983d5eb9427f86f09.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-aaa3355b226f41989845a45462c68cdb.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-aace0a9a1ad6cbfe9e492e99b2eb14e4.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-ab1fb85dccb8e6325a99fca62a476ef7.jpg",
+    "status": "complete",
+    "persons": 6,
+    "gt_persons": 6,
+    "matched": 6,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-ab78be39fcf54451aa89437c75b82cb2.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-af366d748c1fb9a8dbe8345ed8bd35c1.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-af866a11bbf9d7013ede2dedda277e6f.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-b08681d985288f3ddcc52556c4445bab.jpg",
+    "status": "complete",
+    "persons": 4,
+    "gt_persons": 4,
+    "matched": 4,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-b58c93c47793ff3f0010e6cf29c7ca98.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-c29c306002a2f421917c4a9b59f449f7.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 10,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-c565c40ac5d9c5f2659804a3826ab942.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 5,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-c80c8c85444532b3d6bbd799e6c9c4b8.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 4,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-ca41ff5d10bb701e0976d54c8acd58d6.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 4,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-ce9bda3a2d92dbfcd2a2256b6d8e17f4.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-d0264a817d1338b876dcc82c1e5575cb.jpg",
+    "status": "complete",
+    "persons": 5,
+    "gt_persons": 5,
+    "matched": 5,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "source-d3bebfae725c4105a5c7233da9440b24.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "source-ea0ae6faa6f33684ea285af1f6eae79c.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 6,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "source-f90f8c78e44eb2d40158a732d46901c8.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-021.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-022.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 11,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-023.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-024.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 13,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-025.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-046.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-047.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-048.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-049.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-050.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 4,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-071.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-072.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-073.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-074.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-075.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-096.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-097.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-098.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-099.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-100.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-121.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-122.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "fp",
+    "vest_photo": "fp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-123.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-124.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-125.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-146.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-147.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-148.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-149.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-150.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-171.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-172.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-173.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-174.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-175.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-196.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-197.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-198.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-199.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-200.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-221.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-222.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-223.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-224.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-225.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-246.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-247.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-248.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-249.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "fp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-250.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-271.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-272.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-273.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-274.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-275.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-296.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-297.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-298.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-299.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-300.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-321.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-322.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-323.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-324.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-325.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-346.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-347.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-348.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-349.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-350.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-371.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-372.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-373.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-374.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-375.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-396.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-397.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-398.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-399.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-400.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-421.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-422.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-423.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-424.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-425.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-446.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-447.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-448.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-449.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-450.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-471.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-472.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-473.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-474.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-475.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-496.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-497.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-498.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-499.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-500.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-521.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-522.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-523.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-524.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-525.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 3,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-546.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-547.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-548.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-549.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-550.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-571.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-572.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-573.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-574.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-575.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-596.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-597.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-598.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-599.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-600.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-621.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-622.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 3,
+    "matched": 2,
+    "hard_hat_photo": "fp",
+    "vest_photo": "fp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-623.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-624.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "fn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-625.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-646.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-647.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-648.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 1,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-649.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-650.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-671.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-672.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-673.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-674.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-675.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tp"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-696.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-697.jpg",
+    "status": "complete",
+    "persons": 3,
+    "gt_persons": 3,
+    "matched": 3,
+    "hard_hat_photo": "fn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-698.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tp",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-699.jpg",
+    "status": "failed_read",
+    "persons": 0,
+    "gt_persons": 2,
+    "matched": 0,
+    "hard_hat_photo": "tn",
+    "vest_photo": "fn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-700.jpg",
+    "status": "complete",
+    "persons": 2,
+    "gt_persons": 2,
+    "matched": 2,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   },
+   {
+    "file": "ultralytics-ppe-nov2026-705.jpg",
+    "status": "complete",
+    "persons": 1,
+    "gt_persons": 1,
+    "matched": 1,
+    "hard_hat_photo": "tn",
+    "vest_photo": "tn"
+   }
+  ]
+ }
+}

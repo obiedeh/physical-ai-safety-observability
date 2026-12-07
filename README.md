@@ -1,8 +1,8 @@
 # Physical AI Safety Observability
 
-**Status: Functional. Runs on Jetson AGX Thor against simulation footage and generated clips. Live-camera and real-site validation have not been done yet.**
+**Status: Functional. Runs on Jetson AGX Thor against simulation footage, generated clips and a labeled set of construction-site images. Live-camera and real-site validation have not been done yet.**
 
-Runtime safety layer for robots and industrial workcells: cameras configured in a web UI, a vision-language model inspecting frames on the device, safety rules turning its output into structured events, and an operator console to review them. Measured on Jetson AGX Thor: the pipeline's runtime overhead with a mock model, per-frame inference cost with Cosmos-Reason2 served locally by vLLM, and the constrained-decoding guard against the real model server. Detection quality is measured only on 60 labeled simulation pictures, with the full build's scorer ([results](#labeled-simulation-results-2026-10-17-and-2026-11-14)); nothing has been scored on real-world footage.
+Runtime safety layer for robots and industrial workcells: cameras configured in a web UI, a vision-language model inspecting frames on the device, safety rules turning its output into structured events, and an operator console to review them. Measured on Jetson AGX Thor: the pipeline's runtime overhead with a mock model, per-frame inference cost with Cosmos-Reason2 served locally by vLLM, and the constrained-decoding guard against the real model server. Detection quality is measured on 60 labeled simulation pictures and on 200 labeled construction-site images from a public dataset, with the full build's scorer ([results page](results/cosmos3-edge-vs-reason2.md)); nothing has been scored on live-camera or real-site footage.
 
 The goal is operational review, not demo object detection. Nothing here acts autonomously.
 
@@ -168,7 +168,7 @@ python -m edge.worker --source examples/synthetic_30fps_source.json --adapter mo
 
 ## Labeled simulation results, 2026-10-17 and 2026-11-14
 
-**Labeled simulation scenes; not real-world footage.** These results were measured on `jetson-agx-thor` with the labeled scorer of the full build of this project, which is not public. The scorer, the 60 labeled pictures and the Cosmos 3 Edge backend are not part of this repository. The summary reports are committed here so every number can be read from a record.
+**Labeled simulation scenes; not real-world footage.** These results were measured on `jetson-agx-thor` with the labeled scorer of the full build of this project, which is not public. The scorer, the full set of 60 labeled pictures and the Cosmos 3 Edge backend are not part of this repository. The summary reports are committed here so every number can be read from a record, and the [results page](results/cosmos3-edge-vs-reason2.md) adds a second test on 200 labeled construction-site images.
 
 The 60 pictures are Isaac Sim renders at 1280 x 720 in four conditions of 15 pictures each: a worker with a hard hat and vest, a worker with neither, a worker with both inside a restricted zone, and an empty scene. One stylized worker and one background, with strongly correlated poses within each condition.
 
@@ -187,7 +187,7 @@ False protective-gear alarms went from 11 to 0 and all 15 real ones stayed. The 
 
 ### Cosmos Reason 2 (2B) against Cosmos 3 Edge (4B), 2026-11-14
 
-Both models answered the same request: same prompt, same JSON schema, same no-think switch, same 512-token cap. Three runs per model on the 60 pictures, in mixed order with 120 s of rest between runs. Each cell is the median of three runs with the three runs in brackets.
+Both models answered the same request: same prompt, same JSON schema, same no-think switch, same 512-token cap. The [results page](results/cosmos3-edge-vs-reason2.md) puts this comparison on one page with the board versions and the method, next to the same comparison on 200 labeled construction-site images. Three runs per model on the 60 pictures, in mixed order with 120 s of rest between runs. Each cell is the median of three runs with the three runs in brackets.
 
 | Server | Reason 2 (2B) | Cosmos 3 Edge (4B) |
 |---|---|---|
@@ -298,6 +298,7 @@ deploy/       systemd unit
 docs/         design notes; showcase/ holds the one-page project overview
 scripts/      evidence page generator, guard probe
 reports/      committed run artifacts and the generated evidence page
+results/      one-page results with sample images (Cosmos 3 Edge against Reason 2)
 tests/        API, configuration, redaction, guard, poster and live-service tests
 ```
 
@@ -365,7 +366,7 @@ Live cameras are decoded with PyAV, a core dependency. The `edge.worker` CLI rea
 The system runs end to end on the device, but none of the following has a committed measurement.
 
 - **Live-camera latency and power on the Thor.** Every real-model run above used simulation footage read from a file. No run through a live camera has been committed, so capture rate, dropped frames, packet-to-event latency and board power with a camera attached are unknown. The asynchronous poster's effect on throughput is likewise unmeasured.
-- **Rule accuracy on real-world footage.** The only scored results are on 60 labeled simulation pictures [above](#labeled-simulation-results-2026-10-17-and-2026-11-14), measured in the full build. This repository holds no labeled set and no scorer, and nothing has been scored on real footage.
+- **Rule accuracy on real-world footage.** The scored results are on 60 labeled simulation pictures [above](#labeled-simulation-results-2026-10-17-and-2026-11-14) and on 200 labeled construction-site images from a public dataset that mixes photographs with generated images ([results page](results/cosmos3-edge-vs-reason2.md)), both measured in the full build. The construction images score workers and protective gear only, not zones or robot proximity. This repository holds no scorer, and nothing has been scored on live-camera or real-site footage.
 - **Calibration error.** Zones are drawn by hand on a snapshot and the proximity rule uses a fixed pixel distance. Neither is derived from camera calibration, and the error this introduces has not been characterised. This system does not estimate speed.
 - **Long-run stability.** The committed runs last 60 to 390 seconds. Behaviour over hours or days (reconnects, memory, store growth) has not been measured.
 
