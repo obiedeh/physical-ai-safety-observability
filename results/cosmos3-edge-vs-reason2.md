@@ -214,7 +214,7 @@ Three runs per model. Each cell is the median of the three runs, with the three 
 
 Cosmos 3 Edge found the worker far more often and raised none of the false proximity alarms. Reason 2 read the protective gear better on the workers it did find. Neither model is the answer on its own: the person count favours Cosmos 3 Edge, the gear read favours Reason 2.
 
-Before the grammar fix described below, Cosmos 3 Edge run with the model card's command returned no usable answer on 39 of 60 pictures ([`reports/thor/reasoner_comparison_2026-11-14.json`](../reports/thor/reasoner_comparison_2026-11-14.json)). That run is kept as the failure case in the [README](../README.md#cosmos-reason-2-2b-against-cosmos-3-edge-4b-2026-11-14).
+Before the grammar fix described below, Cosmos 3 Edge run with the model card's command returned no usable answer on 39 of 60 pictures ([`reports/thor/reasoner_comparison_2026-11-14.json`](../reports/thor/reasoner_comparison_2026-11-14.json)). That run is kept as the failure case in the [benchmarks](../docs/benchmarks.md#cosmos-reason-2-2b-against-cosmos-3-edge-4b-2026-11-14).
 
 ### Hardware and software
 
@@ -228,13 +228,13 @@ Before the grammar fix described below, Cosmos 3 Edge run with the model card's 
 | Cosmos 3 Edge server | vLLM 0.23.1rc1.dev1306+gbfee6a802, image `vllm/vllm-openai:cosmos3` digest `sha256:db0bb920b0b54e82ea96a98659bbd21921f87d0dcfc86feffdafa2db3f08be55`, `nvidia/Cosmos3-Edge` revision `6afc1256321c3a8e623d89be3bc5117a1e90f96b`, BF16 | same |
 | Both servers | Loaded together for the whole session, no reasoning parser, grammar canary passed before every run | same |
 
-The Cosmos 3 Edge server needed one flag the model card does not carry: `--structured-outputs-config '{"backend": "xgrammar", "disable_any_whitespace": true}'`. Without it the JSON grammar let the model pad its answer with whitespace up to the token cap. The full launch command and the other friction points are in the [README](../README.md#cosmos-reason-2-2b-against-cosmos-3-edge-4b-2026-11-14).
+The Cosmos 3 Edge server needed one flag the model card does not carry: `--structured-outputs-config '{"backend": "xgrammar", "disable_any_whitespace": true}'`. Without it the JSON grammar let the model pad its answer with whitespace up to the token cap. The full launch command and the other friction points are in the [benchmarks](../docs/benchmarks.md#cosmos-reason-2-2b-against-cosmos-3-edge-4b-2026-11-14).
 
 ### Method
 
 - **Pictures.** 60 Isaac Sim renders at 1280 x 720 from one scene with one stylized worker, in four conditions of 15: a worker with hard hat and vest, a worker with neither, a worker with both inside a restricted zone, and an empty scene. Poses are strongly correlated within each condition.
 - **Labels.** Each picture is labeled with whether a worker is present and which safety events should fire: missing protective gear on the 15 pictures without gear, a restricted-zone entry on the 15 zone pictures, and nothing on the rest. No picture holds a robot, so every "too close to the robot" alarm is false.
-- **Request.** Both models got the same system message, the same instruction, the same JSON schema, thinking switched off and a 512-token cap. The instruction is the JSON-only prompt of the `cosmos-reason2` adapter in [`edge/adapters/openai_compatible.py`](../edge/adapters/openai_compatible.py). The schema is not the one in that file: it makes `hard_hat` and `vest` required on every person detection, the change measured in the [2026-10-17 baseline](../README.md#baseline-cosmos-reason-2-2b-and-the-required-protective-gear-fields-2026-10-17).
+- **Request.** Both models got the same system message, the same instruction, the same JSON schema, thinking switched off and a 512-token cap. The instruction is the JSON-only prompt of the `cosmos-reason2` adapter in [`edge/adapters/openai_compatible.py`](../edge/adapters/openai_compatible.py). The schema is not the one in that file: it makes `hard_hat` and `vest` required on every person detection, the change measured in the [2026-10-17 baseline](../docs/benchmarks.md#baseline-cosmos-reason-2-2b-and-the-required-protective-gear-fields-2026-10-17).
 - **Counting.** Each answer went through the full build's safety rules first, at the full build's evaluation snapshot `76182cc` (`measured_source_commit` in the records). The labels were joined only afterwards. An event counts as found when the rule fired on a picture labeled with it, false when it fired on a picture not labeled with it, and missed when it did not fire on a labeled picture. A person counts as found when the answer held at least one `person` detection on a picture with a worker.
 - **Runs.** Three runs per model in mixed order (Reason 2, Edge, Edge, Reason 2, Reason 2, Edge), 120 s of rest between runs, no run dropped and no best run picked.
 
