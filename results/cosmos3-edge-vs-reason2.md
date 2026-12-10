@@ -238,6 +238,21 @@ The Cosmos 3 Edge server needed one flag the model card does not carry: `--struc
 - **Counting.** Each answer went through the full build's safety rules first, at the full build's evaluation snapshot `76182cc` (`measured_source_commit` in the records). The labels were joined only afterwards. An event counts as found when the rule fired on a picture labeled with it, false when it fired on a picture not labeled with it, and missed when it did not fire on a labeled picture. A person counts as found when the answer held at least one `person` detection on a picture with a worker.
 - **Runs.** Three runs per model in mixed order (Reason 2, Edge, Edge, Reason 2, Reason 2, Edge), 120 s of rest between runs, no run dropped and no best run picked.
 
+## Generated lighting: Cosmos 3 redraws the gate clips as daylight, dusk and night, 2026-11-15
+
+**All generated footage; not field evidence.** The full build also has an access gate that checks a worker's protective gear before letting them in. Cosmos3-Nano-Sim-Transfer, run on the same Jetson AGX Thor with NVIDIA's command unchanged, redrew the gate's five test clips as daylight, dusk and night from each clip's edges, keeping each worker's position and gear. The gate's own check, with Cosmos Reason 2 as the reader, then scored every version three times.
+
+![Five gate test clips and their Cosmos 3 daylight, dusk and night redraws](samples/cosmos3-transfer-gate-day-dusk-night.jpg)
+
+| Version | Open or denied decision right (of 15) | Workers without gear let through | Safety-glasses reads right (of 45) |
+|---|---|---|---|
+| Original, resized to 832 x 480 | 15, 15, 15 | 0 | 45 |
+| Daylight redraw | 15, 15, 15 | 0 | 39 |
+| Dusk | 15, 15, 15 | 0 | 38 |
+| Night | 15, 15, 15 | 0 | 27 |
+
+The decision held in every version. The safety glasses, the smallest item, were the read that degraded; the daylight redraw already lost 6 of 45, so part of the loss comes from the redraw itself. Each clip took 148 to 156 s and 3.5 to 3.8 Wh to generate on the board. Cosmos 3 Edge, put behind the same gate unchanged, denied every compliant worker, so it is not a drop-in reader there. Details, brightness and records: [benchmarks](../docs/benchmarks.md#other-cosmos-3-work-in-the-full-build-2026-11-15), [summary](../reports/thor/gate_lighting_transfer_2026-11-15_summary.json), [generation record](../reports/thor/gate_lighting_transfer_2026-11-15_generation.json).
+
 ## Limits
 
 - Test 1 images come from one public dataset that mixes photographs with generated images. Test 2 is one simulated scene with one stylized worker. Neither is live-camera or real-site footage; see [Not yet measured](../README.md#not-yet-measured).
