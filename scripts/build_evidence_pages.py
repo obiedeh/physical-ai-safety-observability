@@ -33,7 +33,7 @@ RUNS: list[tuple[str, str, str]] = [
     ("mock_no_post", "mock, unpaced, no posting", "mock, unpaced"),
     ("cosmos2b_video_60", "Cosmos-Reason2-2B, think block, 4096 cap", "2B, think"),
     ("cosmos2b_video_60_nothink", "Cosmos-Reason2-2B, no think, 512 cap", "2B, no think"),
-    ("cosmos2b_video_60_schema_v1prompt", "Cosmos-Reason2-2B, grammar, original prompt — FAILURE CASE: empty output on every frame; latency and frames/s are the cost of generating nothing", "2B, grammar, old prompt (empty)"),
+    ("cosmos2b_video_60_schema_v1prompt", "Cosmos-Reason2-2B, grammar, original prompt: FAILURE CASE: empty output on every frame; latency and frames/s are the cost of generating nothing", "2B, grammar, old prompt (empty)"),
     ("cosmos2b_video_60_schema", "Cosmos-Reason2-2B, grammar, JSON-only prompt", "2B, grammar"),
     ("cosmos8b_video_60_nothink", "Cosmos-Reason2-8B, no think, 512 cap", "8B, no think"),
     ("cosmos8b_video_60_schema", "Cosmos-Reason2-8B, grammar, JSON-only prompt", "8B, grammar"),
