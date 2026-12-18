@@ -260,10 +260,21 @@ The decision held in every version. The safety glasses, the smallest item, were 
 - Test 1 scores workers and gear only. Zones and robot proximity are scored only in Test 2.
 - The request was written for a workcell camera and was not changed for building sites.
 - Cosmos 3 Edge is BF16, the only precision NVIDIA lists as tested.
-- The sample answers are from run 1 of each model; the per-run records with every answer are kept in the full build.
+- The sample answers are from run 1 of each model; the per-run records with every answer are in [`reports/thor/`](../reports/thor/) as `construction_ppe_2026-12-06_*_run*.json`.
 
 ## Attribution
 
 The Test 1 images in [`samples/`](samples/) are from the Ultralytics Construction-PPE dataset, Ultralytics team, November 2026, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <https://docs.ultralytics.com/datasets/detect/construction-ppe>. Changes: scaled to a 1280-pixel longer side and re-encoded as JPEG.
 
-Scoring harness, labeled picture set, the schema used here and full build are in a private edition. The prompt is public in the adapter named above.
+### Check Test 1 yourself
+
+The Test 1 scorer is public: [`scripts/compare_reasoner_photos.py`](../scripts/compare_reasoner_photos.py), with its tests in [`tests/test_reasoner_photos.py`](../tests/test_reasoner_photos.py). With the dataset downloaded from Ultralytics, these two commands rebuild the scaled images and labels and score the six recorded runs:
+
+```bash
+python -m scripts.compare_reasoner_photos prepare <construction-ppe folder> <work folder>
+python -m scripts.compare_reasoner_photos score reports/thor/construction_ppe_2026-12-06_session.json <work folder>/manifest.json
+```
+
+The second command writes `construction_ppe_2026-12-06_summary.json` and `.md` next to the session file, replacing the committed copies; on 2026-12-17 both came out byte for byte the same. The script's `run` command, which sends the images to the models, needs the full build's adapter and is not runnable from this repository.
+
+Test 2's scorer, its labeled simulation pictures and the JSON schema used in both tests stay in the full build. The prompt is public in the adapter named above.
