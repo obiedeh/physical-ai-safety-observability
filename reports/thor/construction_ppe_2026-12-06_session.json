@@ -1,0 +1,159 @@
+{
+ "schema": "construction-ppe-photo-session-v1",
+ "tag": "2026-12-06",
+ "dataset": "Ultralytics Construction-PPE dataset, Ultralytics team, November 2026, CC BY 4.0 (https://docs.ultralytics.com/datasets/detect/construction-ppe). Validation split, 200 photos, scaled to a 1280-pixel long side.",
+ "order": [
+  "cosmos-reason2",
+  "cosmos3-edge",
+  "cosmos3-edge",
+  "cosmos-reason2",
+  "cosmos-reason2",
+  "cosmos3-edge"
+ ],
+ "endpoints": {
+  "cosmos-reason2": "http://127.0.0.1:8000/v1",
+  "cosmos3-edge": "http://127.0.0.1:8001/v1"
+ },
+ "models": {
+  "cosmos-reason2": "nvidia/cosmos-reason2-2b",
+  "cosmos3-edge": "nvidia/Cosmos3-Edge"
+ },
+ "cooldown_seconds": 60.0,
+ "max_tokens": 512,
+ "started_at": "2026-12-07T03:57:41.567138+00:00",
+ "idle_before": {
+  "n_samples": 59,
+  "rails_mw": {
+   "VDD_GPU": {
+    "p50": 1964.0,
+    "peak": 1964,
+    "min": 1964
+   },
+   "VDD_CPU_SOC_MSS": {
+    "p50": 5894.0,
+    "peak": 5894,
+    "min": 5501
+   },
+   "VIN_SYS_5V0": {
+    "p50": 5653.0,
+    "peak": 5653,
+    "min": 5653
+   },
+   "VIN": {
+    "p50": 20870.0,
+    "peak": 22054,
+    "min": 20048
+   }
+  },
+  "temps_c": {
+   "cpu": {
+    "p50": 44.093,
+    "peak": 45.25
+   },
+   "tj": {
+    "p50": 45.781,
+    "peak": 46.937
+   },
+   "soc012": {
+    "p50": 44.406,
+    "peak": 45.531
+   },
+   "gpu": {
+    "p50": 44.906,
+    "peak": 46.093
+   },
+   "soc345": {
+    "p50": 45.781,
+    "peak": 46.937
+   }
+  },
+  "board_ram_used_mb": {
+   "p50": 78804.0,
+   "peak": 78804
+  }
+ },
+ "runs": [
+  {
+   "backend": "cosmos-reason2",
+   "run": 1,
+   "report": "construction_ppe_2026-12-06_cosmos-reason2_run1.json"
+  },
+  {
+   "backend": "cosmos3-edge",
+   "run": 1,
+   "report": "construction_ppe_2026-12-06_cosmos3-edge_run1.json"
+  },
+  {
+   "backend": "cosmos3-edge",
+   "run": 2,
+   "report": "construction_ppe_2026-12-06_cosmos3-edge_run2.json"
+  },
+  {
+   "backend": "cosmos-reason2",
+   "run": 2,
+   "report": "construction_ppe_2026-12-06_cosmos-reason2_run2.json"
+  },
+  {
+   "backend": "cosmos-reason2",
+   "run": 3,
+   "report": "construction_ppe_2026-12-06_cosmos-reason2_run3.json"
+  },
+  {
+   "backend": "cosmos3-edge",
+   "run": 3,
+   "report": "construction_ppe_2026-12-06_cosmos3-edge_run3.json"
+  }
+ ],
+ "idle_after": {
+  "n_samples": 59,
+  "rails_mw": {
+   "VDD_GPU": {
+    "p50": 1964.0,
+    "peak": 5104,
+    "min": 1963
+   },
+   "VDD_CPU_SOC_MSS": {
+    "p50": 6284.0,
+    "peak": 7460,
+    "min": 5892
+   },
+   "VIN_SYS_5V0": {
+    "p50": 5966.0,
+    "peak": 7190,
+    "min": 5855
+   },
+   "VIN": {
+    "p50": 21872.0,
+    "peak": 24970,
+    "min": 20988
+   }
+  },
+  "temps_c": {
+   "cpu": {
+    "p50": 54.5,
+    "peak": 60.281
+   },
+   "tj": {
+    "p50": 56.062,
+    "peak": 61.375
+   },
+   "soc012": {
+    "p50": 54.5,
+    "peak": 60.0
+   },
+   "gpu": {
+    "p50": 55.562,
+    "peak": 61.281
+   },
+   "soc345": {
+    "p50": 56.062,
+    "peak": 61.343
+   }
+  },
+  "board_ram_used_mb": {
+   "p50": 82517.0,
+   "peak": 82518
+  }
+ },
+ "finished_at": "2026-12-07T05:17:44.022460+00:00"
+}

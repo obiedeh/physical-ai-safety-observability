@@ -64,7 +64,7 @@ Two labeled tests of Cosmos 3 Edge (4B) and Cosmos Reason 2 (2B) on one Jetson A
 | | False "too close to the robot" alarms | 16 | **0** |
 | | False protective-gear alarms | **0** | 3 |
 
-Cosmos 3 Edge raises far fewer false alarms but, on busy images, sometimes lists objects until it hits the token cap and gives no answer. The construction dataset mixes photographs with generated images and does not mark which. Both tests were scored with the full build's labeled scorer, which is not in this repository. Full tables, method and sample answers: [results page](results/cosmos3-edge-vs-reason2.md). Runtime cost on the Thor (Cosmos Reason 2 2B with the JSON grammar: 2.69 s median per frame at about 62 W): [benchmarks](docs/benchmarks.md).
+Cosmos 3 Edge raises far fewer false alarms but, on busy images, sometimes lists objects until it hits the token cap and gives no answer. The construction dataset mixes photographs with generated images and does not mark which. Test 1's scorer and every run record are in this repository, so its numbers can be re-scored; Test 2 was scored with the full build's labeled scorer, which is not. Full tables, method and sample answers: [results page](results/cosmos3-edge-vs-reason2.md). Runtime cost on the Thor (Cosmos Reason 2 2B with the JSON grammar: 2.69 s median per frame at about 62 W): [benchmarks](docs/benchmarks.md).
 
 ## How it works
 
